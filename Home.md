@@ -4,3 +4,6 @@ This is a fully fitted server setup with Angular, NodeJS/Express, and Bootstrap.
 It is meant to be used as a starting point for webapps, so you can get to working on
 your actual app faster.
 
+### Resources ###
+
+* [Getting Started](github.com/NathanMarq/ng-express-scaffold/wiki/Getting-Started "getting started")
