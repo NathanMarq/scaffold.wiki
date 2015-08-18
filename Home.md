@@ -7,3 +7,4 @@ your actual app faster.
 ### Resources ###
 
 * [Getting Started](https://github.com/NathanMarq/ng-express-scaffold/wiki/Getting-Started "getting started")
+* [About the Server](https://github.com/NathanMarq/ng-express-scaffold/wiki/About-the-Server "about the server")
