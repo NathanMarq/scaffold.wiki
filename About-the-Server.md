@@ -1,4 +1,4 @@
-### About the Server ###
+## About the Server ##
 
 The Node Express server will run as a daemon script, and will restart after reboot using Upstart (installed in the bootstrap. See the nodeserver.conf file for settings).
 
@@ -8,7 +8,7 @@ For development, the Node server uses supervisor to restart when server-related 
 
 One thing I've noticed: When running `vagrant suspend` then `vagrant resume`, supervisor may no longer restart the server when you make changes to your node files. Just run a `sudo stop nodeserver` and a `sudo start nodeserver` to get it updating normally again.
 
-## Server Editing ##
+### Server Editing ###
 
 Node Supervisor should handle server restarts when files change, but just in case you need to restart manually, run:
 
