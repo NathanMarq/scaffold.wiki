@@ -8,3 +8,4 @@ your actual app faster.
 
 * [Getting Started](https://github.com/NathanMarq/ng-express-scaffold/wiki/Getting-Started "getting started")
 * [About the Server](https://github.com/NathanMarq/ng-express-scaffold/wiki/About-the-Server "about the server")
+* [Deploying to a Production Environment](https://github.com/NathanMarq/ng-express-scaffold/wiki/AWS-Deployment-Workflow "deploying to a production environment")
