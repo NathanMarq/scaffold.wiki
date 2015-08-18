@@ -1,4 +1,4 @@
-## About the Server ##
+## About ##
 
 The Node Express server will run as a daemon script, and will restart after reboot using Upstart (installed in the bootstrap. See the nodeserver.conf file for settings).
 
