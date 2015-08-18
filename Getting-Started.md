@@ -1,5 +1,3 @@
-### Getting Started ###
-
 **To run this VM, you must have Vagrant installed.**
 
 As an alternative, you can run the bootstrap in your Ubuntu server environment, but replace all the /vagrant dirs with /var.
