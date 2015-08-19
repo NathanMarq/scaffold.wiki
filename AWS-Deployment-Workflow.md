@@ -16,7 +16,7 @@ Then secure the `*.pem` file by:
 
 When that is finished, the EC2 instance can be sshed into. In order to ease this process, it is best to add your ssh key to the `authorized_keys` file in the EC2 instance. This is not necessary, but will make working with it more simple. If you have set up ssh keys with GitHub you can find your public key at https://github.com/your_username_here.keys
 
-`ssh ~/.ssh/*.pem ubuntu@your_url_here` (url can be found in the AWS EC2 Management Console)
+`ssh -i ~/.ssh/*.pem ubuntu@your_url_here` (url can be found in the AWS EC2 Management Console)
 
 From there you will need to copy your ssh-rsa public key into the file by: 
 
