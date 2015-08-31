@@ -9,6 +9,8 @@
 * Node
 	* Express
 	* Supervisor
+	* Domain
+	* log4js
 
 These are all installed when the provisioning bootstrap file runs.
 
