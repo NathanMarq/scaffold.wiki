@@ -63,9 +63,9 @@ Now you need to ssh into the EC2 to put the files into their proper locations.
 
 `sudo mv public/ ../../var/www/`
 
-`sudo mv routes/ ../../var/www/`
+`sudo mv routes/ ../../var/www/nodeserver/`
 
-`sudo mv server.js ../../var/www/`
+`sudo mv server.js ../../var/www/nodeserver/`
 
 `sudo mv package.json ../../var/www/`
 
