@@ -1,6 +1,8 @@
-**To run this VM, you must have Vagrant installed.**
+**To run this VM, you should have Vagrant installed.**
 
-As an alternative, you can run the bootstrap in your Ubuntu server environment, but replace all the /vagrant dirs with /var.
+If you don't have Vagrant, you can run the bootstrap.sh file directly within your virtual machine.
+
+If you do use Vagrant, running vagrant up will automatically install everything you need, and you can follow the next steps
 
 **After cloning the repo, start up the Vagrant box:**
 
