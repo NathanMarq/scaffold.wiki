@@ -23,3 +23,5 @@ If you do use Vagrant, running vagrant up will automatically install everything 
 Navigate to `http://localhost:8082` in your browser to see the action!
 
 **Run `npm run watch` for live editing and refreshes**
+
+**NOTE:** The bootstrapping process should install all of the npm dependencies for you. In case you get any errors or permissions problems, delete the `node_modules` directory and re-run `npm install` from your host machine.
