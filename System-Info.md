@@ -19,4 +19,4 @@ These are all installed when the provisioning bootstrap file runs.
 * phantomjs
 * tape
 
-Versions of all of these can be found in the /var/www/application/package.json file and the /var/www/application/bower.json file.
+Versions of all of these can be found in the application/package.json file and the application/bower.json file.
