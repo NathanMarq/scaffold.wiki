@@ -8,11 +8,9 @@ If you do use Vagrant, running vagrant up will automatically install everything 
 
 `vagrant up`
 
-**Then, from your local machine:**
-
-`cd /var/www/application`
-
 `...`
+
+`cd application`
 
 `bower install`
 
