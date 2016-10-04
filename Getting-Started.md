@@ -10,16 +10,18 @@ If you do use Vagrant, running vagrant up will automatically install everything 
 
 **Then, from your local machine:**
 
-`cd www/public_src/libs`
+`cd /var/www/application`
+
+`...`
 
 `bower install`
 
-`cd ../../`
+`...`
 
-`grunt build`
+`npm run build`
+
+`...`
 
 Navigate to `http://localhost:8082` in your browser to see the action!
 
-**Run grunt watch for live editing/minification:**
-
-`grunt watch`
+**Run `npm run watch` for live editing and refreshes**
