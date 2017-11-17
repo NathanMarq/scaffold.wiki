@@ -6,6 +6,6 @@ your actual app faster.
 
 ### Resources ###
 
-* [Getting Started](Getting Started "getting started")
-* [About the Server](Server About)
-* [Deploying to a Production Environment](AWS Deployment Workflow "deploying to a production environment")
+* [[Getting Started]]
+* [[About the Server|Server About]]
+* [[Deploying to a Production Environment|AWS Deployment Workflow]]
