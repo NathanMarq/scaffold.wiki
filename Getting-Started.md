@@ -20,7 +20,7 @@ If you do use Vagrant, running vagrant up will automatically install everything 
 
 `...`
 
-Navigate to `http://localhost:8082` in your browser to see the action!
+Navigate to `http://localhost:8000` in your browser to see the action!
 
 **Run `npm run watch` for live editing and refreshes**
 
