@@ -4,7 +4,7 @@
 
 **Server Side Dependencies:**
 * nginx
-* Upstart
+* Systemd
 * Monit
 * Node
 	* Express
